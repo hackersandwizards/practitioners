@@ -2,6 +2,7 @@
 name: Matthias Lübken
 photo: ./photo.webp
 linkedin: https://www.linkedin.com/in/luebken/
+relation: freelance
 status: draft
 ---
 

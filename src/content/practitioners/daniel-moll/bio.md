@@ -2,6 +2,7 @@
 name: Daniel Moll
 photo: ./photo.webp
 linkedin: https://www.linkedin.com/in/molltv/
+relation: freelance
 status: draft
 ---
 

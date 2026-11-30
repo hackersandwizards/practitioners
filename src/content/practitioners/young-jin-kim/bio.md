@@ -2,6 +2,7 @@
 name: Young Jin Kim
 photo: ./photo.webp
 linkedin: https://www.linkedin.com/in/yjk
+relation: freelance
 status: draft
 ---
 

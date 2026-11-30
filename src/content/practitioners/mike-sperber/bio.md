@@ -10,6 +10,7 @@ mastodon: https://discuss.systems/@sperbsen
 profiles:
   - https://www.deinprogramm.de/sperber/
 affiliation: Active Group
+relation: freelance
 linkedin: https://www.linkedin.com/in/sperber
 topics: [software-architecture, testing-and-quality, spec-driven-development, platform-engineering, data-and-ml, legacy-modernisation]
 formats: [training, workshop, talk, coaching, assessment]

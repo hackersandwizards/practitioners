@@ -2,6 +2,7 @@
 name: Pini Reznik
 photo: ./photo.webp
 affiliation: "re:cinq"
+relation: partner
 linkedin: https://www.linkedin.com/in/pinireznik
 status: draft
 ---
