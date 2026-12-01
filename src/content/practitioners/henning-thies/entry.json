@@ -1,11 +1,27 @@
 {
   "slug": "henning-thies",
   "name": "Henning Thies",
+  "job": {
+    "en": "Product engineer for Rails and AI delivery",
+    "de": "Product Engineer für Rails und KI-gestützte Delivery"
+  },
+  "expertise": {
+    "en": "Agentic software delivery",
+    "de": "Agentische Softwareentwicklung"
+  },
+  "background": {
+    "en": "Founder of ai-on-rails, 15+ years Rails",
+    "de": "Gründer von ai-on-rails, 15+ Jahre Rails"
+  },
   "linkedin": "https://www.linkedin.com/in/henningthies/",
+  "website": "https://henning-thies.de",
+  "profiles": [
+    "https://ai-on-rails.com"
+  ],
   "status": "draft",
   "photo": "practitioners/henning-thies/photo.webp",
   "bio": {
-    "en": "Henning is a Forward Deployed Engineer in the h&w practitioner network. Seed draft: Henning, replace this text with your own bio, as CONTRIBUTING.md in this repository describes.",
-    "de": ""
+    "en": "Henning is a product engineer from Hamburg who has built and run Ruby on Rails applications for more than fifteen years. Today he works inside client teams as a forward deployed engineer, on a multi-tenant insurance platform and on an AI product that generates fashion imagery for online shops, where he set up a delivery process in which agents write code and a person reviews every change. Through his agency [ai-on-rails](https://ai-on-rails.com) he builds software factories in which agents plan, implement and review while he sets the rules and signs off. His public test bed is [Piratenzeitalter](https://piratenzeitalter.de), a browser strategy game whose players can hand the night shift to their own AI agent over MCP. At hackers&wizards he works with development teams on agentic engineering, from training to delivery in their own codebase.",
+    "de": "Henning ist Product Engineer aus Hamburg und baut und betreibt seit über fünfzehn Jahren Anwendungen mit Ruby on Rails. Heute arbeitet er als Forward Deployed Engineer in den Teams seiner Kunden, an einer mandantenfähigen Plattform für Versicherer und an einem KI-Produkt, das Modebilder für Onlineshops erzeugt und für das er einen Entwicklungsablauf aufgebaut hat, in dem Agents den Code schreiben und ein Mensch jede Änderung prüft. Mit seiner Agentur [ai-on-rails](https://ai-on-rails.com) baut er Software-Factories, in denen Agents planen, umsetzen und prüfen, während er die Regeln setzt und freigibt. Sein öffentliches Versuchsfeld ist [Piratenzeitalter](https://piratenzeitalter.de), ein Browser-Strategiespiel, in dem Spieler die Nachtschicht per MCP an ihren eigenen KI-Agenten abgeben. Bei hackers&wizards begleitet er Entwicklungsteams beim agentischen Arbeiten, vom Training bis zur Umsetzung in ihrer eigenen Codebase."
   }
 }
