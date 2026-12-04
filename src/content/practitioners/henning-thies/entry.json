@@ -18,7 +18,9 @@
   "profiles": [
     "https://ai-on-rails.com"
   ],
-  "status": "draft",
+  "status": "active",
+  "owner": "Henning Thies",
+  "updated": "2026-12-04",
   "photo": "practitioners/henning-thies/photo.webp",
   "bio": {
     "en": "Henning is a product engineer from Hamburg who has built and run Ruby on Rails applications for more than fifteen years. Today he works inside client teams as a forward deployed engineer, on a multi-tenant insurance platform and on an AI product that generates fashion imagery for online shops, where he set up a delivery process in which agents write code and a person reviews every change. Through his agency [ai-on-rails](https://ai-on-rails.com) he builds software factories in which agents plan, implement and review while he sets the rules and signs off. His public test bed is [Piratenzeitalter](https://piratenzeitalter.de), a browser strategy game whose players can hand the night shift to their own AI agent over MCP. At hackers&wizards he works with development teams on agentic engineering, from training to delivery in their own codebase.",

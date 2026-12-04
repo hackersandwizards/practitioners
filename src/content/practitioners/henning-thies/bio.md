@@ -14,7 +14,9 @@ expertise:
 background:
   en: "Founder of ai-on-rails, 15+ years Rails"
   de: "Gründer von ai-on-rails, 15+ Jahre Rails"
-status: draft
+status: active
+owner: Henning Thies
+updated: "2026-12-04"
 ---
 
 Henning is a product engineer from Hamburg who has built and run Ruby on Rails applications for more
