@@ -71,17 +71,17 @@
       {
         "check": "structure",
         "path": ".githooks/pre-push",
-        "reason": "Practitioners can commit and push a bio from a fork without gitleaks or the confidential-terms list."
+        "reason": "Practitioners can commit and push a bio from a fork without betterleaks or the confidential-terms list."
       },
       {
         "check": "structure",
         "path": ".githooks/pre-commit",
-        "reason": "Practitioners can commit and push a bio from a fork without gitleaks or the confidential-terms list."
+        "reason": "Practitioners can commit and push a bio from a fork without betterleaks or the confidential-terms list."
       },
       {
         "check": "structure",
         "path": ".githooks/commit-msg",
-        "reason": "Practitioners can commit and push a bio from a fork without gitleaks or the confidential-terms list."
+        "reason": "Practitioners can commit and push a bio from a fork without betterleaks or the confidential-terms list."
       },
       {
         "check": "confidential",

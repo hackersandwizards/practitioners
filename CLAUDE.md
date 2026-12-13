@@ -59,7 +59,7 @@ pull-request and portrait scripts. It runs outside the gate with a 15-minute cap
 `src/lib/schema.ts` is the contract; `.githooks/pre-commit` runs `astro check` against it when a
 bio is staged, and `.githooks/README.md` lists what else it runs for which path. `bun install`
 enables the hooks per clone. A pull request skips them, so `.github/workflows/pull-request.yml`
-runs gitleaks, `bun run pull-request` (only the bios, `entry.json` and images of one folder) and
+runs betterleaks, `bun run pull-request` (only the bios, `entry.json` and images of one folder) and
 `astro check` over its commits; that is the only CI. It skips `bun run check`
 and `check-confidential`, which a reviewer runs locally (`practitioner-bio`).
 

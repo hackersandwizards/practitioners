@@ -16,24 +16,23 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       # Before any step that runs the pull request's code (install scripts, astro.config), which could
-      # rewrite $GITHUB_ENV or $GITHUB_PATH for later steps. The CLI, not gitleaks-action, which
-      # needs a license secret for organization repositories.
-      - name: gitleaks over the pull request's commits
+      # rewrite $GITHUB_ENV or $GITHUB_PATH for later steps.
+      - name: betterleaks over the pull request's commits
         env:
-          VERSION: 8.30.1
-          SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+          VERSION: 1.10.1
+          SHA256: c174b42d7aa60caf58c0c3e555c0e4bed01fe6b0d99a412bce777b5af4ce913e
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
-          curl -fsSLo gitleaks.tgz "https://github.com/gitleaks/gitleaks/releases/download/v$VERSION/gitleaks_${VERSION}_linux_x64.tar.gz"
-          echo "$SHA256  gitleaks.tgz" | sha256sum -c -
-          tar -xzf gitleaks.tgz -C "$RUNNER_TEMP" gitleaks
-          # The default rules, and no allowlist the pull request itself could add: gitleaks reads
-          # ./.gitleaksignore whatever --gitleaks-ignore-path says.
-          printf '[extend]\nuseDefault = true\n' > "$RUNNER_TEMP/gitleaks.toml"
-          rm -f .gitleaksignore
-          "$RUNNER_TEMP/gitleaks" git --log-opts="$BASE..$HEAD" --redact --no-banner \
-            --config "$RUNNER_TEMP/gitleaks.toml" --ignore-gitleaks-allow
+          curl -fsSLo betterleaks.tgz "https://github.com/betterleaks/betterleaks/releases/download/v$VERSION/betterleaks_${VERSION}_linux_x64.tar.gz"
+          echo "$SHA256  betterleaks.tgz" | sha256sum -c -
+          tar -xzf betterleaks.tgz -C "$RUNNER_TEMP" betterleaks
+          # The default rules, and no allowlist the pull request itself could add: betterleaks loads
+          # no config from the checkout unless told to, but reads ./.gitleaksignore and
+          # ./.betterleaksignore.
+          rm -f .gitleaksignore .betterleaksignore
+          "$RUNNER_TEMP/betterleaks" git --log-opts="$BASE..$HEAD" --redact --no-banner \
+            --ignore-gitleaks-allow
       # Reads packageManager from package.json.
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
       # The base's copy, run outside the checkout, so neither the pull request's script nor its

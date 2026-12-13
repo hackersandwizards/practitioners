@@ -17,6 +17,6 @@ Oxlint and ESLint on the same code. The repository adopts scaffolding's pinned `
 which makes Bun save new dependencies at exact versions.
 
 Each contributor hook has its own exact-path structure allow entry in `package.json`.
-Practitioners can commit and push a bio from a fork without gitleaks or the confidential-terms
+Practitioners can commit and push a bio from a fork without betterleaks or the confidential-terms
 list. The custom `.githooks/pre-commit` and `.githooks/pre-push` continue to handle these commits
 and pushes, and `.githooks/commit-msg` remains absent.
