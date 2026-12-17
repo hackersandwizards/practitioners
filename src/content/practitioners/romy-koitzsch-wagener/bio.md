@@ -2,6 +2,14 @@
 name: Romy Koitzsch-Wagener
 photo: ./photo.webp
 affiliation: freelance
+relation: staff
+feminine: true
+job:
+  en: "Operating support"
+  de: "Operating Support"
+background:
+  en: "Freelance agile and AI consultant with a project management background"
+  de: "Freiberuflich als Agile- und AI-Consultant, kommt aus dem Projektmanagement"
 linkedin: https://www.linkedin.com/in/romy-koitzsch-wagener
 website: https://koitzsch-wagener.de/
 status: active

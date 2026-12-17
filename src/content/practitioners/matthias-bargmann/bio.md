@@ -3,6 +3,7 @@ name: Matthias Bargmann
 photo: ./photo.webp
 linkedin: https://www.linkedin.com/in/matthias-bargmann/
 website: https://bargmann.io
+relation: freelance
 expertise:
   en: "Software factories"
   de: "Software Factories"

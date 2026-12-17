@@ -1,5 +1,6 @@
 ---
 name: Thomas Tränkler
+photo: ./photo.webp
 affiliation: freelance
 relation: freelance
 linkedin: https://www.linkedin.com/in/traenkler/
@@ -21,7 +22,9 @@ languages:
 ai_tools:
   - { name: Claude Code, depth: leads, teaches: true }
   - { name: Codex, depth: leads }
-status: draft
+status: active
+owner: Thomas Tränkler
+updated: "2026-12-17"
 ---
 
 Thomas Tränkler is a cognitive neuroscientist and software engineer in Munich who builds and leads

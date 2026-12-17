@@ -5,6 +5,7 @@ linkedin: https://www.linkedin.com/in/henningthies/
 website: https://henning-thies.de
 profiles:
   - https://ai-on-rails.com
+relation: freelance
 job:
   en: "Product engineer for Rails and AI delivery"
   de: "Product Engineer für Rails und KI-gestützte Delivery"

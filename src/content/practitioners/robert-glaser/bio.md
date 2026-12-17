@@ -2,6 +2,7 @@
 name: Robert Glaser
 photo: ./photo.webp
 affiliation: Exxeta
+relation: guest
 job: { en: Head of Applied AI at Exxeta, de: Head of Applied AI bei Exxeta }
 expertise: { en: Agentic engineering, de: Agentic Engineering }
 background: { en: "Software engineer by training, previously 16 years at INNOQ, last as Head of Data & AI, SaaS co-founder with exit", de: "Ausgebildeter Software Engineer, zuvor 16 Jahre bei INNOQ, zuletzt Head of Data & AI, SaaS-Mitgründer mit Exit" }

@@ -1,6 +1,7 @@
 {
   "slug": "henning-thies",
   "name": "Henning Thies",
+  "relation": "freelance",
   "job": {
     "en": "Product engineer for Rails and AI delivery",
     "de": "Product Engineer für Rails und KI-gestützte Delivery"
