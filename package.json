@@ -1,6 +1,6 @@
 {
   "name": "practitioners",
-  "version": "1.7.20",
+  "version": "1.7.21",
   "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
@@ -201,6 +201,12 @@
         "check": "confidential",
         "path": "src/content/practitioners/thomas-kern/**",
         "text": "thomas kern",
+        "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
+      },
+      {
+        "check": "confidential",
+        "path": "src/content/practitioners/thomas-traenkler/**",
+        "text": "Thomas Tränkler",
         "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
       },
       {
