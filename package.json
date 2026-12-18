@@ -39,8 +39,8 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@hackersandwizards/admin": "git+https://github.com/hackersandwizards/admin.git#v1.44.0",
-    "@hackersandwizards/brand": "git+https://github.com/hackersandwizards/brand.git#v2.33.2",
-    "@hackersandwizards/scaffolding": "git+https://github.com/hackersandwizards/scaffolding.git#v5.57.5",
+    "@hackersandwizards/brand": "git+https://github.com/hackersandwizards/brand.git#v2.33.3",
+    "@hackersandwizards/scaffolding": "git+https://github.com/hackersandwizards/scaffolding.git#v5.57.6",
     "@tailwindcss/vite": "4.3.5",
     "@types/bun": "1.4.5",
     "@typescript/native": "npm:typescript@7.1.2",
@@ -127,20 +127,8 @@
       },
       {
         "check": "confidential",
-        "path": "src/content/practitioners/henning-thies/**",
-        "text": "Henning Thies",
-        "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
-      },
-      {
-        "check": "confidential",
         "path": "src/content/practitioners/jonathan-stemmildt/**",
         "text": "Jonathan Stemmildt",
-        "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
-      },
-      {
-        "check": "confidential",
-        "path": "src/content/practitioners/matthias-bargmann/**",
-        "text": "matthias bargmann",
         "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
       },
       {
@@ -181,12 +169,6 @@
       },
       {
         "check": "confidential",
-        "path": "src/content/practitioners/romy-koitzsch-wagener/**",
-        "text": "Romy Koitzsch Wagener",
-        "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
-      },
-      {
-        "check": "confidential",
         "path": "src/content/practitioners/steffen-heilmann/**",
         "text": "Steffen Heilmann",
         "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
@@ -201,12 +183,6 @@
         "check": "confidential",
         "path": "src/content/practitioners/thomas-kern/**",
         "text": "thomas kern",
-        "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
-      },
-      {
-        "check": "confidential",
-        "path": "src/content/practitioners/thomas-traenkler/**",
-        "text": "Thomas Tränkler",
         "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"
       },
       {
