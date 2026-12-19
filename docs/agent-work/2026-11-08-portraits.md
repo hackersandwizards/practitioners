@@ -207,7 +207,7 @@ skin texture.
 
 - A: cosine against the current portrait at least 0.90.
 - B: landmark residual at most 6.9 %, the largest value among the earlier run's four candidates
-  (website item `review-portraits-ai`).
+  (website items `review-portraits-ai-*`).
 - C: cosine against each reference at least 0.90, as the brief states it.
 - D, reported beside C: against each reference from another shoot, the candidate's cosine is at
   least the real current portrait's cosine to that reference.
@@ -241,7 +241,7 @@ both the current file and such a reference has to sit between them: two angles o
 add up to at most 51.7°, which is a cosine of 0.62 between the two photos. C's two references from
 other shoots and A's second reference lie below that, so no image can pass there; the others leave
 only a narrow midpoint. The bar holds for a same-shot reference, as in the earlier run's controls
-at 0.91 to 0.93 (website item `review-portraits-ai`), and says nothing about a photo from another
+at 0.91 to 0.93 (website items `review-portraits-ai-*`), and says nothing about a photo from another
 day. Rejecting on it changes no outcome here, because gates A and D already reject all 12.
 
 Review: none, because no candidate survived the identity gate.
