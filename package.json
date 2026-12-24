@@ -51,7 +51,7 @@
     "prettier": "3.10.3",
     "satteri": "0.12.0",
     "sharp": "0.35.6",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "tailwindcss": "4.3.5",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
