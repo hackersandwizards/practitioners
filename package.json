@@ -92,6 +92,12 @@
       },
       {
         "check": "confidential",
+        "path": "src/content/practitioners/anastasia-karavdina/**",
+        "text": "Vattenfall",
+        "reason": "the practitioner's own employer, which they name in their own entry; allowed by h&w for this folder only, and any other term still fails"
+      },
+      {
+        "check": "confidential",
         "path": "src/content/practitioners/daniel-moll/**",
         "text": "Daniel Moll",
         "reason": "the practitioner's own name in their own entry, published content of this repository; os keeps the names not on hackersandwizards.dev on the list, so the entry is bound to this spelling and folder and any other term still fails"

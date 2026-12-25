@@ -1,11 +1,24 @@
 {
   "slug": "anastasia-karavdina",
   "name": "Anastasia Karavdina",
+  "job": {
+    "en": "Tech Lead for Data & AI at Vattenfall",
+    "de": "Tech Lead für Data & AI bei Vattenfall"
+  },
+  "expertise": {
+    "en": "Enterprise AI adoption",
+    "de": "KI-Einführung in Unternehmen"
+  },
+  "background": {
+    "en": "PhD in particle physics, formerly at CERN, Blue Yonder and Kaufland",
+    "de": "Promotion in Teilchenphysik, früher am CERN, bei Blue Yonder und Kaufland"
+  },
   "linkedin": "https://www.linkedin.com/in/dr-anastasia-karavdina/",
+  "website": "https://www.karavdina.com",
   "status": "draft",
   "photo": "practitioners/anastasia-karavdina/photo.webp",
   "bio": {
-    "en": "Anastasia is a Forward Deployed Leader in the h&w practitioner network. Seed draft: Anastasia, replace this text with your own bio, as CONTRIBUTING.md in this repository describes.",
-    "de": ""
+    "en": "Anastasia Karavdina is a Tech Lead at Vattenfall, guiding teams of data engineers and ML/AI engineers. Before moving into industry in 2019, Anastasia worked in particle physics, in collaborations of up to 2,500 people such as the CMS experiment at CERN. At Blue Yonder, a leading supply chain software vendor, Anastasia learned to turn a model that works on a laptop into one that runs 24/7 for a retailer in 30 countries.\n\nAt Agentic Conf Hamburg in 2026, Anastasia spoke about [what holds back AI coding assistants in large enterprises](https://www.youtube.com/watch?v=YYmF2CtIuXk), based on a survey run for the talk. Anastasia has mentored more than 100 data and AI professionals and works with h&w as a Forward Deployed Leader.",
+    "de": "Anastasia Karavdina ist Tech Lead bei Vattenfall und führt dort Teams aus Data Engineers und ML/AI Engineers. Vor dem Wechsel in die Wirtschaft im Jahr 2019 forschte Anastasia in der Teilchenphysik, in Kollaborationen mit bis zu 2.500 Menschen wie dem CMS-Experiment am CERN. Bei Blue Yonder, einem führenden Anbieter von Supply-Chain-Software, lernte Anastasia, wie aus einem Modell, das auf dem Laptop läuft, eines wird, das für einen Handelskonzern in 30 Ländern rund um die Uhr arbeitet.\n\nAuf der Agentic Conf Hamburg 2026 zeigte Anastasia anhand einer eigenen Umfrage, [was KI-Coding-Assistenten in Großunternehmen ausbremst](https://www.youtube.com/watch?v=YYmF2CtIuXk). Anastasia hat mehr als 100 Fachleute aus Data und KI im Mentoring begleitet und arbeitet mit h&w als Forward Deployed Leader."
   }
 }
