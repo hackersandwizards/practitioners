@@ -12,7 +12,9 @@ expertise:
 background:
   en: "PhD in particle physics, formerly at CERN, Blue Yonder and Kaufland"
   de: "Promotion in Teilchenphysik, früher am CERN, bei Blue Yonder und Kaufland"
-status: draft
+status: active
+owner: Anastasia Karavdina
+updated: "2026-12-21"
 ---
 
 Anastasia Karavdina is a Tech Lead at Vattenfall, guiding teams of data engineers and ML/AI
