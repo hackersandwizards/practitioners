@@ -81,7 +81,9 @@ gets step 3's `owner`, `updated` and `status` on `main` and a fresh `entry.json`
 ## Their pull request
 
 1. Check the author: the GitHub account is the person's, shown by a profile they keep that links
-   it (their website, LinkedIn) or by their mail from the address h&w holds for them. Then, on
+   it (their website, LinkedIn), by their mail from the address h&w holds for them, or by public
+   commits GitHub attributes to the account under that address
+   (`gh api 'search/commits?q=author:<login>'`). Then, on
    your own `main` and before any checkout, `git fetch origin +pull/<number>/head:pr-<number>` and
    `bun run pull-request origin/main...pr-<number>`, for a pull request from before a rewrite
    `<their first commit>^ <their last commit>`: it passes only the bios, `entry.json` and images
@@ -97,7 +99,10 @@ gets step 3's `owner`, `updated` and `status` on `main` and a fresh `entry.json`
    `git commit -C <their last commit> --trailer "Closes: #<number>" -- <paths>`, naming every path
    the cherry-pick staged plus `entry.json` and the `package.json` entry below; this keeps their
    authorship and runs the pre-commit hook a plain cherry-pick skips. A confidential term other
-   than the person's own name is a review comment and blocks the merge. Where the confidential step
+   than the person's own name is a review comment and blocks the merge, unless a founder allows it:
+   its `scaffolding.allow` entry, bound to their folder, then goes into the merge commit itself
+   (`git merge --no-ff --no-commit` of the head step 1 checked, `bun run export`, `bun run check`,
+   commit, push), since on `main` alone it matches nothing and fails the gate. Where the confidential step
    names their own name, it gets one `scaffolding.allow` entry in `package.json` per path, with the
    name as `text` (matching ignores case; a list holds other spellings) and their folder as
    `src/content/practitioners/<slug>/**`, committed on `main` before the merge: the pull request's
