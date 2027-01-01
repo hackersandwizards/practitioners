@@ -7,7 +7,9 @@
   },
   "claudeMdExcludes": [
     "/Users/*/.claude/rules/**",
-    "/home/*/.claude/rules/**"
+    "/home/*/.claude/rules/**",
+    "/Users/*/.claude-defense/rules/**",
+    "/home/*/.claude-defense/rules/**"
   ],
   "hooks": {
     "SessionStart": [
